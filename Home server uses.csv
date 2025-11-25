@@ -1,0 +1,13 @@
+Use,Program,Category,Frequency,Self-hosted,AI role
+Photo viewing,immich,Photo,Continuous,Yes,None
+Photo editing,Lightroom,Photo,1-3x/week,Mixed,Unknown
+RAG,?,Personal Database,Daily or more,Mixed,Smart retrieval
+Photo backup workflow with high throughput,From phones or memory card,Photo,,Mixed,Minor once set up
+Voice notes and notes database,Multiple,Personal Database,Multiple times daily,Mixed,Smart tagging and categorization
+Entertainment Media,Plex,Video streaming,5-10 times a week,Yes,None
+Initial file system clean up and organization,?,Personal Database,1 time,Mixed,Smart context awareness
+Workflow Automation,n8n,System Tool,Continuous,Mixed,"Smart categorization, troubleshooting decisions, and other decision making"
+Photo processing tool,Custom made n8n workflows,Photo,1-2 times a week,Mixed,analysis when tools produce low confidence results
+Network monitoring and repair,n8n,System Tool,Daily,Mixed,For reasoning when automated processes fail
+Home automation,Home Assistant & n8n,Automation,Continuous,Yes,?
+File share,Unraid SMB?,Documents,Continuous,Yes,None for general folder access
